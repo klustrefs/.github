@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Questions via GitHub Discussions"
+    url: https://github.com/orgs/klustrefs/discussions
+    about: "Great for usage questions, design proposals, and general support."
+  - name: "Security reports"
+    url: https://github.com/klustrefs/.github/security/advisories/new
+    about: "Please disclose vulnerabilities privately so we can coordinate a fix before going public."

@@ -1,0 +1,28 @@
+name: Feature Request
+description: Share an idea that would make Klustrefs better
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We're still shaping Klustrefs. A short description of the problem and your idea is enough.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem do you want to solve?
+      description: Keep it short and practical.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+      description: Describe the change you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Links, alternatives, mockups, etc.
